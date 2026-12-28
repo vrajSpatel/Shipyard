@@ -1,0 +1,24 @@
+{
+  "name": "shipyard",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "server",
+    "dashboard"
+  ],
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "lint": "eslint .",
+    "test": "npm test -w server",
+    "test:integration": "npm run test:integration -w server",
+    "test:load": "node scripts/load-test.js",
+    "build": "npm run build -w dashboard"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "autocannon": "^9.0.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.1"
+  }
+}
